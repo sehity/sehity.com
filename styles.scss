@@ -4,4 +4,6 @@ $font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
 $headings-font-family: "Source Serif 4", Georgia, serif;
 /*-- scss:rules --*/
 @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@500;600&display=swap');
-.lead { font-size: 1.2rem; }
+#quarto-header { display: none; }
+#title-block-header { text-align: center; margin-top: 28vh; }
+.landing { text-align: center; font-size: 1.15rem; color: #555; }

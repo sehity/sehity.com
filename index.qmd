@@ -1,18 +1,10 @@
 ---
-title: "Tarek el Sehity"
-subtitle: "Psychologist and researcher"
+title: "Welcome to sehity.com"
+title-block-banner: false
 ---
 
-::: {.lead}
-I study how people relate to what they own, earn and inherit, and how families and institutions take responsibility together.
+::: {.landing}
+The website of Tarek el Sehity is being relaunched.
+
+New content will follow soon.
 :::
-
-I am a Senior Researcher and Lecturer at the Sigmund Freud University Vienna (SFU), where I coordinate the master's programme in Business and Economic Psychology, and an associate researcher at ISTC-CNR in Rome.
-
-My work runs along three lines:
-
-- **[Business families](areas/family-business.qmd):** the psychology of families with extraordinary responsibilities.
-- **[Money and possession](areas/money-possession.qmd):** how money, wealth and owned objects become part of the self.
-- **[Mental-health services](areas/mental-health.qmd):** Open Dialogue and restraint-free psychiatric care in Italy.
-
-*This site is being relaunched; full content follows shortly.*

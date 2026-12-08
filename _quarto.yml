@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+
+website:
+  title: "Tarek el Sehity"
+  site-url: "https://sehity.com"
+  description: "Psychology of business families, money and possession, and mental-health services."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Research
+        menu:
+          - href: areas/family-business.qmd
+          - href: areas/money-possession.qmd
+          - href: areas/mental-health.qmd
+      - href: publications.qmd
+      - href: work-with-me.qmd
+      - href: contact.qmd
+  page-footer:
+    left: "© 2026 Tarek el Sehity"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [litera, styles.scss]
+    toc: false
+    smooth-scroll: true

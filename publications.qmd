@@ -1,0 +1,5 @@
+---
+title: "Publications"
+---
+
+*The publication list will be generated from a bibliography file.*

@@ -3,12 +3,15 @@ project:
   output-dir: _site
   resources:
     - CNAME
+    - img/
 
 website:
-  title: "sehity.com"
+  title: "Tarek el Sehity"
   site-url: "https://sehity.com"
 
 format:
   html:
     theme: [litera, styles.scss]
     page-layout: full
+    include-before-body: _header.html
+    include-after-body: _footer.html

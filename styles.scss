@@ -1,9 +1,49 @@
 /*-- scss:defaults --*/
-$primary: #1f3a5f;
-$font-family-sans-serif: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
-$headings-font-family: "Source Serif 4", Georgia, serif;
+$se-navy: #2a3343;
+$se-navy-dark: #222a38;
+$se-steel: #4a6c9b;
+$se-link: #5b7fb5;
+$primary: $se-steel;
+$link-color: $se-link;
+$body-bg: #eeeeee;
+$body-color: #222222;
+$font-size-base: 0.9rem;
+
 /*-- scss:rules --*/
-@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@500;600&display=swap');
-#quarto-header { display: none; }
-#title-block-header { text-align: center; margin-top: 28vh; }
-.landing { text-align: center; font-size: 1.15rem; color: #555; }
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Source+Code+Pro:wght@400;500&display=swap');
+
+html, body { overflow-x: hidden; }
+body, p, li, td { font-family: "Courier Prime", "Courier New", monospace !important; }
+.se-full { width: 100vw; position: relative; left: 50%; margin-left: -50vw; }
+.se-wrap { max-width: 940px; margin: 0 auto; padding: 0 10px; }
+#quarto-content { padding-top: 0 !important; margin-top: 0 !important; }
+#title-block-header { display: none; }
+main.content { max-width: 940px; margin: 0 auto !important; padding-top: 0 !important; }
+
+/* top bar + white brand strip */
+.se-topbar { background: $se-navy; color: #b9c2cf; font: 12px/34px Arial, Helvetica, sans-serif; }
+.se-topbar .se-wrap { display: flex; justify-content: space-between; }
+.se-top-right { color: #8ea6c8; }
+.se-brand { background: #fff; height: 80px; display: flex; align-items: center; }
+.se-brand .se-wrap { width: 100%; }
+.se-name { font-family: "Source Code Pro", monospace; letter-spacing: .2em; color: $se-navy; font-size: 1.1rem; text-decoration: none; }
+
+/* sepia band with menu */
+.se-band { background: url("img/hero-band.jpg") center top / cover; padding-top: 20px; }
+.se-nav { display: flex; background: linear-gradient($se-navy, $se-navy-dark); border-top: 4px solid $se-steel; box-shadow: 0 6px 12px rgba(0,0,0,.25); }
+.se-nav a { font: 16px Arial, Helvetica, sans-serif; color: #d6dce6; padding: 20px 30px; border-right: 1px solid rgba(255,255,255,.12); text-decoration: none; }
+.se-nav a.active, .se-nav a:hover { background: $se-steel; color: #fff; }
+
+/* white card with gold banner, continuing the sepia band */
+.se-hero { background: url("img/hero-band.jpg") center bottom / cover; }
+.se-card { max-width: 920px; margin: 0 auto; background: #fff; padding: 20px; box-shadow: 0 8px 14px rgba(0,0,0,.18); }
+.se-banner { height: 170px; background: url("img/gold-banner.jpg") center / cover; }
+
+/* type */
+h1, h2, h3 { font-family: "Source Code Pro", monospace; text-transform: uppercase; letter-spacing: .06em; font-weight: 400; color: #222; border: 0 !important; }
+.se-welcome { text-align: center; padding: 70px 0 90px; }
+.se-welcome h2 { font-size: 1.7rem; margin-bottom: 1.2rem; }
+.se-welcome p { color: #555; }
+
+.se-footer { width: 100%; background: $se-navy; color: #b9c2cf; font: 12px Arial, sans-serif; padding: 50px 0 70px; text-align: center; }
+.nav-footer, #quarto-header { display: none; }

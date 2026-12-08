@@ -4,8 +4,7 @@ pagetitle: "Tarek el Sehity · sehity.com"
 
 ::: {.se-full .se-hero}
 ::: {.se-card}
-::: {.se-banner}
-:::
+![](img/goldbauch-banner.jpg){.se-banner-img fig-alt="Detail of Eva Pliem, Goldbauch"}
 :::
 :::
 

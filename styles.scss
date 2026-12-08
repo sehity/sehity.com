@@ -37,7 +37,8 @@ main.content { max-width: 940px; margin: 0 auto !important; padding-top: 0 !impo
 /* white card with gold banner, continuing the sepia band */
 .se-hero { background: url("img/hero-band.jpg") center bottom / cover; }
 .se-card { max-width: 920px; margin: 0 auto; background: #fff; padding: 20px; box-shadow: 0 8px 14px rgba(0,0,0,.18); }
-.se-banner { height: 170px; background: url("img/gold-banner.jpg") center / cover; }
+.se-banner-img { display: block; width: 100%; height: auto; margin: 0; }
+.se-card p { margin: 0; }
 
 /* type */
 h1, h2, h3 { font-family: "Source Code Pro", monospace; text-transform: uppercase; letter-spacing: .06em; font-weight: 400; color: #222; border: 0 !important; }

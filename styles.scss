@@ -29,13 +29,14 @@ main.content { max-width: 940px; margin: 0 auto !important; padding-top: 0 !impo
 .se-name { font-family: "Source Code Pro", monospace; letter-spacing: .2em; color: $se-navy; font-size: 1.1rem; text-decoration: none; }
 
 /* sepia band with menu */
-.se-band { background: url("img/hero-band.jpg") center top / cover; padding-top: 20px; }
+.se-band { background: url("img/hero-band.jpg") center 0 / 2400px auto no-repeat #6e5f40; padding-top: 20px; height: 82px; }
+.se-nav { height: 62px; }
 .se-nav { display: flex; background: linear-gradient($se-navy, $se-navy-dark); border-top: 4px solid $se-steel; box-shadow: 0 6px 12px rgba(0,0,0,.25); }
-.se-nav a { font: 16px Arial, Helvetica, sans-serif; color: #d6dce6; padding: 20px 30px; border-right: 1px solid rgba(255,255,255,.12); text-decoration: none; }
+.se-nav a { font: 16px/58px Arial, Helvetica, sans-serif; color: #d6dce6; padding: 0 30px; border-right: 1px solid rgba(255,255,255,.12); text-decoration: none; }
 .se-nav a.active, .se-nav a:hover { background: $se-steel; color: #fff; }
 
 /* white card with gold banner, continuing the sepia band */
-.se-hero { background: url("img/hero-band.jpg") center bottom / cover; }
+.se-hero { background: url("img/hero-band.jpg") center -82px / 2400px auto no-repeat #6e5f40; }
 .se-card { max-width: 920px; margin: 0 auto; background: #fff; padding: 20px; box-shadow: 0 8px 14px rgba(0,0,0,.18); }
 .se-banner-img { display: block; width: 100%; height: auto; margin: 0; }
 .se-card p { margin: 0; }

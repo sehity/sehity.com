@@ -2,6 +2,20 @@
   <div class="se-topbar"><div class="se-wrap"><span>Tarek el Sehity</span><span class="se-top-right">Psychology &middot; Money &middot; Business Families &middot; Mental Health</span></div></div>
   <div class="se-brand"><div class="se-wrap"><a href="/" class="se-name">TAREK EL SEHITY</a></div></div>
   <div class="se-band"><div class="se-wrap">
-    <nav class="se-nav"><a href="/" class="active">Home</a></nav>
+    <nav class="se-nav">
+      <a href="/">Home</a>
+      <a href="/research.html">Research</a>
+      <a href="/lectures.html">Lectures</a>
+      <a href="/consulting.html">Consulting</a>
+      <a href="/about.html">About</a>
+    </nav>
   </div></div>
 </header>
+<script>
+  (function () {
+    var here = location.pathname.replace(/index\.html$/, '');
+    document.querySelectorAll('.se-nav a').forEach(function (a) {
+      if (a.getAttribute('href') === here) a.classList.add('active');
+    });
+  })();
+</script>

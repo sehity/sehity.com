@@ -1,0 +1,11 @@
+---
+pagetitle: "Research · Tarek el Sehity"
+---
+
+::: {.se-page}
+## Research
+
+My research on the psychology of money and possession, business families, and mental-health services.
+
+*This page is in preparation.*
+:::

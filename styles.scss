@@ -49,3 +49,7 @@ h1, h2, h3 { font-family: "Source Code Pro", monospace; text-transform: uppercas
 
 .se-footer { width: 100%; background: $se-navy; color: #b9c2cf; font: 12px Arial, sans-serif; padding: 50px 0 70px; text-align: center; }
 .nav-footer, #quarto-header { display: none; }
+
+/* ordinary subpages */
+.se-page { padding: 50px 0 80px; }
+.se-page h2 { font-size: 1.6rem; margin-bottom: 1.2rem; }

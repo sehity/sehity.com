@@ -1,0 +1,11 @@
+---
+pagetitle: "Lectures · Tarek el Sehity"
+---
+
+::: {.se-page}
+## Lectures
+
+Courses and teaching at Sigmund Freud University Vienna.
+
+*This page is in preparation.*
+:::

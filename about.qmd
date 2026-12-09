@@ -1,0 +1,11 @@
+---
+pagetitle: "About · Tarek el Sehity"
+---
+
+::: {.se-page}
+## About
+
+Background and biography.
+
+*This page is in preparation.*
+:::

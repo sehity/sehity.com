@@ -1,0 +1,11 @@
+---
+pagetitle: "Consulting · Tarek el Sehity"
+---
+
+::: {.se-page}
+## Consulting
+
+Keynotes, workshops and advisory work.
+
+*This page is in preparation.*
+:::

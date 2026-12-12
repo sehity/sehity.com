@@ -5,7 +5,27 @@ pagetitle: "About · Tarek el Sehity"
 ::: {.se-page}
 ## About
 
-Background and biography.
+I am a psychologist working at the intersection of economic psychology, family science and organisational studies. I am a Senior Researcher and Lecturer at the Faculty of Psychology of the Sigmund Freud Private University in Vienna (SFU), where I coordinate the international master's programme in Business and Economic Psychology, and an associate researcher at the Institute of Cognitive Sciences and Technologies of the National Research Council of Italy (ISTC-CNR) in Rome.
 
-*This page is in preparation.*
+### What I work on
+
+My research follows three lines that, over the years, have come to inform one another:
+
+- **The psychology of money and possession:** what money is, where it comes from, and what it "does" to us, from the perception of prices after the introduction of the euro to the meaning of wealth, collections and owned objects for the self.
+- **Business families:** how multigenerational families with extraordinary responsibilities hold together, transmit and co-create values, and develop a shared sense of purpose, a line of work I have developed with Heinrich Liechtenstein since 2013.
+- **Mental-health services:** the evaluation of Open Dialogue, co-produced services and restraint-free psychiatric care in Italy (with Raffaella Pocobello at ISTC-CNR).
+
+### Background
+
+I trained as an economic psychologist at the University of Vienna (with Erich Kirchler), at the Université René Descartes Paris 5 (with Christine Roland-Lévy) and at Sapienza University of Rome (with Anna Maria de Rosa), and received my doctorate from the University of Vienna in 2006 with a thesis on price developments after the euro introduction and the social representations of the new currency. My interest in money began precisely then, when the single European currency was physically introduced in 2001/02, and it has not left me since.
+
+My work has been supported by, among others, the John Templeton Foundation, the Austrian Science Fund (FWF Erwin Schrödinger Fellowship), a Marie Curie Fellowship, the Austrian National Bank, the Italian Ministry of Health, IESE Business School and Dr. Ing. h.c. F. Porsche AG. In 2006 I received the Bank Austria Award for Innovative Research.
+
+### Teaching
+
+At SFU I teach the psychology of money, research paradigms in business and economic psychology, organisational psychology and scientific writing, and I supervise master's theses on family businesses, values, money and work. In research and teaching alike, I investigate the psychology of ownership and possessions, currently in the project *The Material Mind*. I have previously taught at the University of Vienna and at LUISS Guido Carli in Rome.
+
+### Elsewhere
+
+[ORCID 0000-0002-4951-8885](https://orcid.org/0000-0002-4951-8885)
 :::

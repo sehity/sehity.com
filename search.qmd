@@ -1,0 +1,38 @@
+---
+pagetitle: "Search · sehity.com"
+search: false
+---
+
+::: {.se-page}
+## Search
+
+<p id="se-summary"></p>
+<ul class="se-results" id="se-results"></ul>
+:::
+
+```{=html}
+<script>
+(async function () {
+  const q = (new URLSearchParams(location.search).get('find') || '').trim();
+  const input = document.querySelector('.se-search input'); if (input) input.value = q;
+  const out = document.getElementById('se-results'), sum = document.getElementById('se-summary');
+  if (!q) { sum.textContent = 'Type a word into the search box above.'; return; }
+  const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const data = await (await fetch('se-search.json')).json();
+  const clean = t => (t || '').replace(/\s+/g, ' ').trim();
+  const seen = new Set(), hits = [];
+  for (const d of data) {
+    if (d.href.startsWith('search.html')) continue;
+    const text = clean(d.text), hay = (d.title + ' ' + text).toLowerCase();
+    if (!terms.every(t => hay.includes(t))) continue;
+    const key = d.href; if (seen.has(key)) continue; seen.add(key);
+    const i = Math.max(0, text.toLowerCase().indexOf(terms[0]) - 80);
+    hits.push({ href: d.href, title: d.title, snip: (i > 0 ? '… ' : '') + text.slice(i, i + 220) + '…' });
+  }
+  const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  const mark = s => terms.reduce((acc, t) => acc.replace(new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'), esc(s));
+  sum.textContent = hits.length ? hits.length + ' result' + (hits.length > 1 ? 's' : '') + ' for "' + q + '"' : 'Nothing found for "' + q + '".';
+  out.innerHTML = hits.map(h => '<li><a href="' + h.href + '">' + esc(h.title) + '</a><br><span class="se-snip">' + mark(h.snip) + '</span></li>').join('');
+})();
+</script>
+```

@@ -4,10 +4,13 @@ project:
   resources:
     - CNAME
     - img/
+    - favicon.ico
+    - apple-touch-icon.png
 
 website:
   title: "Tarek el Sehity"
   site-url: "https://sehity.com"
+  favicon: favicon.png
 
 format:
   html:
@@ -15,3 +18,5 @@ format:
     page-layout: full
     include-before-body: _header.html
     include-after-body: _footer.html
+    include-in-header:
+      text: <link rel="apple-touch-icon" href="/apple-touch-icon.png">

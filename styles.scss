@@ -57,7 +57,7 @@ h1, h2, h3 { font-family: "Source Code Pro", monospace; text-transform: uppercas
 
 /* landing page */
 .se-intro { text-align: center; font-size: 1.2rem; max-width: 720px; margin: 55px auto 40px; color: #333; }
-.se-doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 55px; }
+.se-doors { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-bottom: 55px; }
 .se-door { background: #fff; border-top: 4px solid $se-steel; padding: 22px 22px 18px; box-shadow: 0 4px 10px rgba(0,0,0,.08); display: flex; flex-direction: column; }
 .se-door h3 { font-size: 1.02rem; text-transform: none; letter-spacing: .01em; line-height: 1.4; margin: 0 0 .8rem; font-weight: 500; }
 .se-door p { color: #444; margin: 0 0 1rem; }
@@ -100,3 +100,37 @@ header.se-header { left: 0; margin-left: 0; width: 100%; }
 .se-primer { font-size: 0.82rem; }
 .se-zotero .csl-bib-body { line-height: 1.45 !important; }
 .se-zotero li { margin-bottom: 0.5rem; }
+
+/* About: the whole forest as page background, text on a light sheet */
+body.se-page-forest { background: #6e5f40 url("img/forest-full.jpg") center top / cover fixed; }
+body.se-page-forest .se-page { background: rgba(255,255,255,.93); padding: 40px 50px 60px; margin: 30px 0 60px; box-shadow: 0 8px 18px rgba(0,0,0,.25); }
+body.se-page-forest .se-hero { background: none; }
+@media (max-width: 760px) {
+  body.se-page-forest { background-attachment: scroll; background-size: auto 100vh; }
+  body.se-page-forest .se-page { padding: 24px 18px 40px; margin: 16px 0 40px; }
+}
+body.se-page-forest .se-band { background: none; }
+
+/* white band: search left, line of thought centre, site name right */
+.se-brand { height: auto; min-height: 80px; padding: 14px 0; }
+.se-brand-row { display: grid; grid-template-columns: 210px 1fr; align-items: center; gap: 40px; }
+.se-search { display: flex; }
+.se-search input { width: 100%; border: 1px solid #c9cfd8; border-right: 0; padding: 6px 10px; font: 13px Arial, sans-serif; background: #f7f8fa; }
+.se-search button { border: 0; background: $se-navy; color: #fff; padding: 0 12px; font-size: 15px; cursor: pointer; }
+.se-search button:hover { background: $se-steel; }
+.se-thought { margin: 0; text-align: right; font-style: italic; font-size: .9rem; color: #444; }
+.se-name { font-size: .95rem; white-space: nowrap; }
+@media (max-width: 760px) {
+  .se-brand-row { grid-template-columns: 1fr; gap: 10px; }
+  .se-thought { text-align: center; }
+  .se-thought { grid-row: 2; font-size: .75rem; }
+  .se-name { font-size: .85rem; }
+}
+/* search page */
+.se-results { list-style: none; padding: 0; }
+.se-results li { margin-bottom: 1.2rem; }
+.se-results a { font-weight: 700; }
+.se-results .se-snip { color: #555; font-size: .85rem; }
+.se-results mark { background: #f3e7b7; padding: 0; }
+
+.se-gloss { display: block; margin-top: .9rem; font-style: normal; font-size: .85rem; color: #333; line-height: 1.55; }

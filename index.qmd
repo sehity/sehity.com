@@ -3,12 +3,6 @@ pagetitle: "sehity.com · Money, possessions, families and care"
 description: "Research on what money, possessions and family legacies do to us, and on how we organise help for persons in crisis."
 ---
 
-::: {.se-full .se-hero}
-::: {.se-card}
-![](img/goldbauch-banner.jpg){.se-banner-img fig-alt="Detail of Eva Pliem, Goldbauch"}
-:::
-:::
-
 ::: {.se-intro}
 This site is about money, possessions and family and what it takes to turn them into resources.
 :::
@@ -37,12 +31,23 @@ Open Dialogue, co-produced services and psychiatric care without restraint.
 
 [Mental-health services →](research.qmd)
 :::
+
+::: {.se-door}
+### How to give beyond buying and selling?
+
+Family philanthropy, shared purpose and private support for better mental-health care. On giving as a relationship rather than an exchange.
+
+[Philanthropy and giving →](research.qmd)
+:::
 :::
 
 ::: {.se-quote}
-Only the possession of an enormous amount of money gives a decisive direction to the life of its owner which the wealthy person can hardly escape from.
+*Nihil est sine ratione.*\
+Nothing is without a reason.
 
-<span class="se-quote-src">Georg Simmel, *Philosophy of Money* (1900), p. 311</span>
+<span class="se-quote-src">Gottfried Wilhelm Leibniz, principle of sufficient reason</span>
+
+<span class="se-gloss">If nothing is without a reason, no person can be studied apart from the reasons that make them a person. To dismantle or ignore personhood is to lose the very subject of psychological research. Ethics forms the foundation of sound psychological research and is the only way to overcome the replication crisis in the psychological and social sciences.</span>
 :::
 
 ::: {.se-primer}

@@ -1,2 +1,7 @@
-<footer class="se-footer"><div class="se-wrap">&copy; 2026 Tarek el Sehity &middot; sehity.com</div></footer>
+<footer class="se-footer"><div class="se-wrap">&copy; 2026 sehity.com</div></footer>
 <script>document.body.appendChild(document.querySelector('.se-footer'));</script>
+<script>
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    if (a.hostname && a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener'; }
+  });
+</script>

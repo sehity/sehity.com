@@ -1,5 +1,6 @@
 project:
   type: website
+  post-render: scripts/build_search.py
   output-dir: _site
   resources:
     - CNAME
@@ -11,6 +12,7 @@ website:
   title: "Tarek el Sehity"
   site-url: "https://sehity.com"
   favicon: favicon.png
+  search: false
 
 format:
   html:

@@ -108,16 +108,17 @@ body.se-page-forest .se-band { background: none; }
 
 /* white band: search left, line of thought centre, site name right */
 .se-brand { height: auto; min-height: 80px; padding: 14px 0; }
-.se-brand-row { display: grid; grid-template-columns: 210px 1fr auto; align-items: center; gap: 24px; }
+.se-brand-row { display: grid; grid-template-columns: 210px 1fr; align-items: center; gap: 40px; }
 .se-search { display: flex; }
 .se-search input { width: 100%; border: 1px solid #c9cfd8; border-right: 0; padding: 6px 10px; font: 13px Arial, sans-serif; background: #f7f8fa; }
 .se-search button { border: 0; background: $se-navy; color: #fff; padding: 0 12px; font-size: 15px; cursor: pointer; }
 .se-search button:hover { background: $se-steel; }
-.se-thought { margin: 0; text-align: center; font-style: italic; font-size: .85rem; color: #555; }
+.se-thought { margin: 0; text-align: right; font-style: italic; font-size: .9rem; color: #444; }
 .se-name { font-size: .95rem; white-space: nowrap; }
 @media (max-width: 760px) {
-  .se-brand-row { grid-template-columns: 1fr auto; gap: 10px 14px; }
-  .se-thought { grid-column: 1 / -1; grid-row: 2; font-size: .72rem; }
+  .se-brand-row { grid-template-columns: 1fr; gap: 10px; }
+  .se-thought { text-align: center; }
+  .se-thought { grid-row: 2; font-size: .75rem; }
   .se-name { font-size: .85rem; }
 }
 /* search page */

@@ -31,6 +31,14 @@ Open Dialogue, co-produced services and psychiatric care without restraint.
 
 [Mental-health services →](research.qmd)
 :::
+
+::: {.se-door}
+### How to give without buying nor selling?
+
+Family philanthropy, shared purpose and private support for better mental-health care. On giving as a relationship rather than an exchange.
+
+[Philanthropy and giving →](research.qmd)
+:::
 :::
 
 ::: {.se-quote}

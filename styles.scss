@@ -57,7 +57,7 @@ h1, h2, h3 { font-family: "Source Code Pro", monospace; text-transform: uppercas
 
 /* landing page */
 .se-intro { text-align: center; font-size: 1.2rem; max-width: 720px; margin: 55px auto 40px; color: #333; }
-.se-doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 55px; }
+.se-doors { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-bottom: 55px; }
 .se-door { background: #fff; border-top: 4px solid $se-steel; padding: 22px 22px 18px; box-shadow: 0 4px 10px rgba(0,0,0,.08); display: flex; flex-direction: column; }
 .se-door h3 { font-size: 1.02rem; text-transform: none; letter-spacing: .01em; line-height: 1.4; margin: 0 0 .8rem; font-weight: 500; }
 .se-door p { color: #444; margin: 0 0 1rem; }

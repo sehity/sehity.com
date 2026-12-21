@@ -95,3 +95,13 @@ header.se-header { left: 0; margin-left: 0; width: 100%; }
   .se-page { padding: 30px 0 50px; }
 }
 .se-door .anchorjs-link, .se-door .anchor-section { display: none !important; }
+
+/* About: the whole forest as page background, text on a light sheet */
+body.se-page-forest { background: #6e5f40 url("img/forest-full.jpg") center top / cover fixed; }
+body.se-page-forest .se-page { background: rgba(255,255,255,.93); padding: 40px 50px 60px; margin: 30px 0 60px; box-shadow: 0 8px 18px rgba(0,0,0,.25); }
+body.se-page-forest .se-hero { background: none; }
+@media (max-width: 760px) {
+  body.se-page-forest { background-attachment: scroll; background-size: auto 100vh; }
+  body.se-page-forest .se-page { padding: 24px 18px 40px; margin: 16px 0 40px; }
+}
+body.se-page-forest .se-band { background: none; }

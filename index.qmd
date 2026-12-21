@@ -3,12 +3,6 @@ pagetitle: "sehity.com · Money, possessions, families and care"
 description: "Research on what money, possessions and family legacies do to us, and on how we organise help for persons in crisis."
 ---
 
-::: {.se-full .se-hero}
-::: {.se-card}
-![](img/goldbauch-banner.jpg){.se-banner-img fig-alt="Detail of Eva Pliem, Goldbauch"}
-:::
-:::
-
 ::: {.se-intro}
 This site is about money, possessions and family and what it takes to turn them into resources.
 :::

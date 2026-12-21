@@ -47,7 +47,7 @@ Nothing is without a reason.
 
 <span class="se-quote-src">Gottfried Wilhelm Leibniz, principle of sufficient reason</span>
 
-<span class="se-gloss">If nothing is without a reason, no person can be studied apart from the reasons that make them a person. To dismantle or ignore personhood is to lose the very subject of psychological research. Ethics forms the foundation of sound psychological research and is the only way to overcome the replication crisis in the psychological and social sciences.</span>
+<span class="se-gloss">If nothing is without a reason, no person can be studied apart from the reasons that make them a person. To dismantle or ignore personhood is to lose the very subject of psychological research.</span>
 :::
 
 ::: {.se-primer}

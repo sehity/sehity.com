@@ -10,7 +10,7 @@ description: "Research on what money, possessions and family legacies do to us, 
 :::
 
 ::: {.se-intro}
-This site is for people who wonder what money, possessions and family legacies do to us, and what we can do with them.
+This site is about money, possessions and family and what it takes to turn them into resources.
 :::
 
 ::: {.se-doors}

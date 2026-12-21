@@ -4,7 +4,7 @@ description: "Research on what money, possessions and family legacies do to us, 
 ---
 
 ::: {.se-intro}
-This site is about money, possessions and family and what it takes to turn them into resources.
+This site is about research and insights on money, possessions and family and what it takes to turn them into resources.
 :::
 
 ::: {.se-doors}

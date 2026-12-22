@@ -43,7 +43,8 @@ Family philanthropy, shared purpose and private support for better mental-health
 
 ::: {.se-quote}
 *Nihil est sine ratione.*\
-Nothing is without a reason.
+Nothing is without reason.
+Nichts ist ohne Grund.
 
 <span class="se-quote-src">Gottfried Wilhelm Leibniz, principle of sufficient reason</span>
 

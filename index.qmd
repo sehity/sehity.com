@@ -9,19 +9,19 @@ This site is about research and insights on money, possessions and family and wh
 
 ::: {.se-doors}
 ::: {.se-door}
-### Why is inheriting wealth more challenging than creating it?
-
-Founders build; heirs receive. How business families pass on values, purpose and responsibility across generations.
-
-[Business families →](research.qmd)
-:::
-
-::: {.se-door}
 ### Who are we beyond our possessions?
 
 What we own becomes part of who we are. On ownership, attachment and the self.
 
 [The Material Mind →](research.qmd)
+:::
+
+::: {.se-door}
+### How to give beyond buying and selling?
+
+Family philanthropy, shared purpose and private support for better mental-health care. On giving as a relationship rather than an exchange.
+
+[Philanthropy and giving →](research.qmd)
 :::
 
 ::: {.se-door}
@@ -33,11 +33,11 @@ Open Dialogue, co-produced services and psychiatric care without restraint.
 :::
 
 ::: {.se-door}
-### How to give beyond buying and selling?
+### Why is inheriting wealth psychologically more challenging than creating it?
 
-Family philanthropy, shared purpose and private support for better mental-health care. On giving as a relationship rather than an exchange.
+Founders build; heirs receive. On business families' values, purpose and responsibility across generations.
 
-[Philanthropy and giving →](research.qmd)
+[Business families →](research.qmd)
 :::
 :::
 
